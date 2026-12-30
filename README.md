@@ -52,10 +52,15 @@ Nothing gets installed. To remove the game, delete the folder.
 
 ![Driving along a cliff road on Falcon Ridge](images/falcon-ridge.jpg)
 
-![The Raptor R pre-runner truck in the car selector](images/raptor.jpg)
+![A narrow village street on Borgo Alto](images/borgo-alto.jpg)
+
+![The BMW M3 E30 in the car selector](images/bmw.jpg)
+
+![The three-wheel Ape in the car selector](images/ape.jpg)
 
 **Tips**
 
+- For a fast start, hold the brake and the gas together during the countdown, then let go of the brake on GO.
 - Slow down before a corner, not in the middle of it. There's no minimap, so watch the road ahead.
 - Tap the handbrake to swing the back of the car around a tight bend.
 - Hold the brake and the handbrake together to lock the back wheels while you slow down. You can still steer.

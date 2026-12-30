@@ -2,7 +2,7 @@
 
 Triple Caution is an arcade rally game for Windows, still in early development. Pick a map and a car, then slide it down the road from the driver's seat, against the clock.
 
-**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/latest/download/TripleCaution-Windows.zip)** (zip, for Windows)
+**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.1/TripleCaution-Windows.zip)** (zip, for Windows)
 
 [See what's in each version](https://github.com/Fischdog24/TripleCaution-releases/releases)
 

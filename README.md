@@ -2,7 +2,7 @@
 
 Triple Caution is an arcade rally game for Windows, still in early development. Pick a map and a car, then slide it down the road from the driver's seat, against the clock.
 
-**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.1/TripleCaution-Windows.zip)** (zip, for Windows)
+**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.2.0/TripleCaution-Windows.zip)** (zip, for Windows)
 
 [See what's in each version](https://github.com/Fischdog24/TripleCaution-releases/releases)
 
@@ -22,7 +22,7 @@ Nothing gets installed. To remove the game, delete the folder.
 
 ## How to play
 
-1. Press **Drive**, then use the arrows on screen to pick a map and a car. Amber Woods is the shorter map, all on dirt. Falcon Ridge is a longer mountain climb on dirt and pavement.
+1. Press **Drive**, then use the arrows on screen to pick a map and a car. Amber Woods is the shorter map, all on dirt. Falcon Ridge is a longer mountain climb on dirt and pavement. There are eleven rally cars and a Ford Raptor R pre-runner truck.
 2. Wait for the countdown, then drive to the finish as fast as you can. A quick run earns a bronze, silver or gold medal, and your best time on each map is saved.
 3. If you end up in the trees or stuck, press **R** to get back on the road. The clock keeps running, but the car never takes damage.
 
@@ -46,12 +46,19 @@ The gearbox is automatic. Gamepad controls haven't been tested yet.
 
 ![Driving along a cliff road on Falcon Ridge](images/falcon-ridge.jpg)
 
+![The Raptor R pre-runner truck in the car selector](images/raptor.jpg)
+
 **Tips**
 
 - Slow down before a corner, not in the middle of it. There's no minimap, so watch the road ahead.
 - Tap the handbrake to swing the back of the car around a tight bend.
+- Hold the brake and the handbrake together to lock the back wheels while you slow down. You can still steer.
 - When the back slides out, steer the way it's sliding to catch it.
 - Start with an all-wheel-drive car (AWD in the car menu). The rear-wheel-drive ones (RWD) spin more easily. If you keep spinning, turn traction control on.
+
+## Known problem
+
+If the car rolls backwards on a slope, it can drop into reverse.
 
 ## Feedback
 

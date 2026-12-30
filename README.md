@@ -2,7 +2,7 @@
 
 Triple Caution is an arcade rally game for Windows, still in early development. Pick a map and a car, then slide it down the road from the driver's seat, against the clock.
 
-**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.2.0/TripleCaution-Windows.zip)** (zip, for Windows)
+**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.3.0/TripleCaution-Windows.zip)** (zip, for Windows)
 
 [See what's in each version](https://github.com/Fischdog24/TripleCaution-releases/releases)
 
@@ -22,21 +22,27 @@ Nothing gets installed. To remove the game, delete the folder.
 
 ## How to play
 
-1. Press **Drive**, then use the arrows on screen to pick a map and a car. Amber Woods is the shorter map, all on dirt. Falcon Ridge is a longer mountain climb on dirt and pavement. There are eleven rally cars and a Ford Raptor R pre-runner truck.
+1. Press **Drive**, then use the arrows on screen to pick a map and a car. Amber Woods is the shorter map, all on dirt. Falcon Ridge is a longer mountain climb on dirt and pavement. There are eleven rally cars and two desert trucks, a Ford Raptor R and a Ram TRX.
 2. Wait for the countdown, then drive to the finish as fast as you can. A quick run earns a bronze, silver or gold medal, and your best time on each map is saved.
-3. If you end up in the trees or stuck, press **R** to get back on the road. The clock keeps running, but the car never takes damage.
+3. If you end up in the trees or stuck, press **R** to get back on the road. Each reset adds 10 seconds to your time, but the car never takes damage.
 
-| Action | Keyboard | Gamepad |
-|---|---|---|
-| Steer | A and D, or left and right arrows | Left stick |
-| Accelerate | W or up arrow | Right trigger |
-| Brake and reverse | S or down arrow | Left trigger |
-| Handbrake | Space | Bottom face button or right shoulder |
-| Back to the road | R | Top face button |
-| Pause | Esc | Start |
-| Mute | M | None |
+| Action | Keyboard | Xbox controller | PS5 controller |
+|---|---|---|---|
+| Steer | A and D, or left and right arrows | Left stick or D-pad | Left stick or D-pad |
+| Accelerate | W or up arrow | RT | R2 |
+| Brake, and reverse once stopped | S or down arrow | LT | L2 |
+| Handbrake | Space | A or RB | Cross or R1 |
+| Back to the road | R | Y | Triangle |
+| Shift up (manual) | Caps Lock | B | Circle |
+| Shift down (manual) | Left or right Shift | X | Square |
+| Pause | Esc | Menu | Options |
+| Mute | M | None | None |
 
-The gearbox is automatic. Gamepad controls haven't been tested yet.
+**Controllers:** plug one in, or pair it over Bluetooth, at any time. To change the map or car, move up to the arrows on screen and press A or Cross. In the car menu, the right stick turns the view around the car.
+
+**Gears** are automatic unless you pick **Manual** in **Settings**.
+
+**Keys** can be changed under **Settings > Keybinds**. Controller buttons can't be changed.
 
 **Traction control** is in **Settings**, and works the same on dirt and pavement:
 
@@ -55,10 +61,6 @@ The gearbox is automatic. Gamepad controls haven't been tested yet.
 - Hold the brake and the handbrake together to lock the back wheels while you slow down. You can still steer.
 - When the back slides out, steer the way it's sliding to catch it.
 - Start with an all-wheel-drive car (AWD in the car menu). The rear-wheel-drive ones (RWD) spin more easily. If you keep spinning, turn traction control on.
-
-## Known problem
-
-If the car rolls backwards on a slope, it can drop into reverse.
 
 ## Feedback
 

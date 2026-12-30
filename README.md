@@ -22,7 +22,7 @@ Nothing gets installed. To remove the game, delete the folder.
 
 ## How to play
 
-1. Press **Drive**, then use the arrows on screen to pick a map and a car. Amber Woods is the shorter map, all on dirt. Falcon Ridge is a longer mountain climb on dirt and pavement. There are eleven rally cars and two desert trucks, a Ford Raptor R and a Ram TRX.
+1. Press **Drive**, then use the arrows on screen to pick a map and a car. Amber Woods is the shorter map, all on dirt. Falcon Ridge is a longer mountain climb on dirt and pavement. Borgo Alto runs through narrow Italian streets, all on pavement. There are thirteen rally cars and two desert trucks, a Ford Raptor R and a Ram TRX.
 2. Wait for the countdown, then drive to the finish as fast as you can. A quick run earns a bronze, silver or gold medal, and your best time on each map is saved.
 3. If you end up in the trees or stuck, press **R** to get back on the road. Each reset adds 10 seconds to your time, but the car never takes damage.
 

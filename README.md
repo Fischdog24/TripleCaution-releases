@@ -2,9 +2,9 @@
 
 Triple Caution is an arcade rally game for Windows, still in early development. Pick a map and a car, then slide it down the road from the driver's seat, against the clock.
 
-**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/latest)**
+**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.1/TripleCaution-Windows.zip)** (zip, for Windows)
 
-> The first version isn't up yet. Check back soon.
+[See what's in each version](https://github.com/Fischdog24/TripleCaution-releases/releases)
 
 This page holds only the game downloads. The source code isn't here.
 
@@ -12,9 +12,9 @@ This page holds only the game downloads. The source code isn't here.
 
 ## Start the game
 
-1. On the download page, under **Assets**, choose `TripleCaution-Windows.zip`. You don't need a GitHub account. The two "Source code" files are not the game.
+1. Use the download link above to get `TripleCaution-Windows.zip`. You don't need a GitHub account.
 2. On a Windows computer, right-click the zip and choose **Extract All**.
-3. Open the extracted folder and run `TripleCaution.exe`. Keep all the files in that folder together, or the game won't start.
+3. Open the `TripleCaution` folder inside and run `TripleCaution.exe`. Keep all the files in that folder together, or the game won't start.
 
 Windows may show a blue "Windows protected your PC" box, because the game isn't signed. If you downloaded it from this page, choose **More info**, then **Run anyway**.
 
@@ -38,6 +38,12 @@ Nothing gets installed. To remove the game, delete the folder.
 
 The gearbox is automatic. Gamepad controls haven't been tested yet.
 
+**Traction control** is in **Settings**, and works the same on dirt and pavement:
+
+- **On** gives the most help and keeps the back of the car in line.
+- **Semi** is the normal setting. The car slides, but helps you catch it.
+- **Off** gives you no help. The wheels can spin, and you can hold a slide with the throttle and steering.
+
 ![Driving along a cliff road on Falcon Ridge](images/falcon-ridge.jpg)
 
 **Tips**
@@ -45,7 +51,7 @@ The gearbox is automatic. Gamepad controls haven't been tested yet.
 - Slow down before a corner, not in the middle of it. There's no minimap, so watch the road ahead.
 - Tap the handbrake to swing the back of the car around a tight bend.
 - When the back slides out, steer the way it's sliding to catch it.
-- Start with an all-wheel-drive car (AWD in the car menu). The rear-wheel-drive ones (RWD) spin more easily.
+- Start with an all-wheel-drive car (AWD in the car menu). The rear-wheel-drive ones (RWD) spin more easily. If you keep spinning, turn traction control on.
 
 ## Feedback
 

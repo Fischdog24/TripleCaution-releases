@@ -2,7 +2,7 @@
 
 Triple Caution is an arcade rally game for Windows, still in early development. Pick a map and a car, then slide it down the road from the driver's seat, against the clock. Drive alone, or bring a friend online as your co-driver.
 
-**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.4.0/TripleCaution-Windows.zip)** (zip, for Windows)
+**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.5.0/TripleCaution-Windows.zip)** (zip, for Windows)
 
 [See what's in each version](https://github.com/Fischdog24/TripleCaution-releases/releases)
 
@@ -54,14 +54,16 @@ Nothing gets installed. To remove the game, delete the folder.
 
 - For a fast start, hold the gas during the countdown. The car takes off when it ends.
 - Slow down before a corner, not in the middle of it. There's no minimap, so watch the road ahead.
+- On Valle Cirio, the rows of bumps throw low cars around, so slow down for them. The desert trucks and the Baja Bug can take them flat out.
 - Tap the handbrake to swing the back of the car around a tight bend.
 - Hold the brake and the handbrake together to lock the back wheels while you slow down. You can still steer.
 - When the back slides out, steer the way it's sliding to catch it.
 - Start with an all-wheel-drive car (AWD in the car menu). The rear-wheel-drive ones (RWD) spin more easily. If you keep spinning, turn traction control on.
+- If the game runs slowly, turn off **Working mirrors** in **Settings**.
 
 ## Drive with a co-driver
 
-One of you drives. The other sits in the passenger seat with a GPS and calls out the road. You each need a Windows PC and **the same version of the game**, but no account.
+One of you drives. The other sits in the passenger seat with a GPS and calls out the road. You each need a Windows PC and **the same version of the game**, but no account. The game won't let you play together if your versions don't match.
 
 1. The driver presses **Drive > Multiplayer > Start a crew** and sends the code on screen to the co-driver.
 2. The co-driver presses **Drive > Multiplayer > Join a crew** and types or pastes the code.
@@ -86,8 +88,22 @@ The game has no voice chat, so talk over Discord or a call. If the co-driver lea
 | Falcon Ridge | 4.6 km | Dirt and pavement. A mountain climb with hairpins and cliff roads |
 | Borgo Alto | 4.3 km | Pavement. Narrow Italian streets, a roundabout and a hilltop town |
 | Koivula | 5.5 km | Dirt. Flat-out Finnish roads with six big jumps |
+| Dragon Gap | 5.2 km | Pavement. Over 60 bends through a Tennessee forest, like the Tail of the Dragon |
+| Valle Cirio | 7.0 km | Desert, like the Baja 1000. A village, river beds, a big jump and a dry lake taken flat out |
 
-The map menu draws each route from above. There are sixteen vehicles: thirteen rally cars, a Ford Raptor R and a Ram TRX desert truck, and a time attack Corvette C6 on slick tires. The Corvette is the fastest on pavement and very slippery on dirt.
+The map menu draws each route from above. There are 26 vehicles:
+
+- **All-wheel drive:** Lancia Delta Evo 2, Audi Sport Quattro S1, Audi 200 Quattro, Ford RS200, Subaru Impreza, Mitsubishi Lancer Evo IV, Peugeot 205 T16, Toyota Celica GT-Four, Porsche 959, Škoda Fabia Rally2 and Lamborghini Huracán Sterrato.
+- **Rear-wheel drive:** Fiat 131 Abarth, Lancia Stratos, Lancia 037, BMW M3 E30, BMW 2002, Ford Escort RS1800, Porsche 911 Safari, Porsche 944 Safari and the three-wheel Ape.
+- **Front-wheel drive:** Mini Cooper S.
+- **Desert trucks and buggy:** Ford Raptor R, Ram TRX, Chevrolet C10 and a Volkswagen Baja Bug.
+- **Time attack:** Corvette C6 on slick tires. It's the fastest on pavement and very slippery on dirt.
+
+![The ten newest cars, from a red Mini to a green and white Škoda](images/new-cars.jpg)
+
+![Driving the Raptor through the forest on Dragon Gap, with the road behind in its mirrors](images/dragon-gap.jpg)
+
+![A Raptor in the air over the big jump on Valle Cirio](images/valle-cirio.jpg)
 
 ![A car flying through the finish banner on Koivula](images/koivula.jpg)
 
@@ -97,12 +113,10 @@ The map menu draws each route from above. There are sixteen vehicles: thirteen r
 
 ![The time attack Corvette C6 in the car selector](images/corvette.jpg)
 
-![The three-wheel Ape in the car selector](images/ape.jpg)
-
 ## Feedback
 
 These are test versions, so expect rough edges. Tell me what you think in [Issues](https://github.com/Fischdog24/TripleCaution-releases/issues) (this needs a free GitHub account), or message me directly. Say which map and car you were driving.
 
 ## Credits
 
-Made by [@Fischdog24](https://github.com/Fischdog24). Text is set in the Inter font, under the [SIL Open Font License](Inter-LICENSE.txt). Triple Caution isn't connected to any car maker.
+Made by [@Fischdog24](https://github.com/Fischdog24). Text is set in the Inter font, under the [SIL Open Font License](Inter-LICENSE.txt). Dragon Gap's road shape comes from [OpenStreetMap](https://www.openstreetmap.org/copyright), © OpenStreetMap contributors. Triple Caution isn't connected to any car maker.

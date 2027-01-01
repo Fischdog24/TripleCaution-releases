@@ -2,13 +2,13 @@
 
 Triple Caution is an arcade rally game for Windows, still in early development. Pick a map and a car, then slide it down the road from the driver's seat, against the clock. Drive alone, or bring a friend online as your co-driver.
 
-**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.5.0/TripleCaution-Windows.zip)** (zip, for Windows)
+**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.6.0/TripleCaution-Windows.zip)** (zip, for Windows)
 
 [See what's in each version](https://github.com/Fischdog24/TripleCaution-releases/releases)
 
 This page holds only the game downloads. The source code isn't here.
 
-![The car selector: a white rally car with red and blue stripes on a dirt road in autumn light](images/car-selector.jpg)
+![The car selector: a white rally car with red and blue stripes on a dirt road through green fields](images/car-selector.jpg)
 
 ## Start the game
 
@@ -22,9 +22,9 @@ Nothing gets installed. To remove the game, delete the folder.
 
 ## How to play
 
-1. Press **Drive**, then **Single player**, and use the arrows on screen to pick a map and a car.
-2. Wait for the countdown, then drive to the finish as fast as you can. A quick run earns a bronze, silver or gold medal, and your best time on each map is saved.
-3. If you end up in the trees or stuck, press **R** to get back on the road. Each reset adds 10 seconds to your time, but the car never takes damage.
+1. Press **Drive**, then **Single player**, and use the arrows on screen to pick a map and a car. In the map menu you can also choose day or night, and clear weather, rain or fog.
+2. Wait for the countdown, then drive to the finish as fast as you can. A quick run earns a bronze, silver or gold medal, and your best time on each map is saved, separately for each time of day and weather.
+3. If you end up in the trees or stuck, press **R** to get back on the road. Each reset adds 10 seconds to your time, but a crash never harms the car unless you turn on crash damage (see below).
 
 | Action | Keyboard | Xbox controller | PS5 controller |
 |---|---|---|---|
@@ -35,6 +35,8 @@ Nothing gets installed. To remove the game, delete the folder.
 | Back to the road | R | Y | Triangle |
 | Shift up (manual) | Caps Lock | B | Circle |
 | Shift down (manual) | Left or right Shift | X | Square |
+| Headlights on or off | L | D-pad up | D-pad up |
+| Flash the brights (hold) | F | LB | L1 |
 | Pause | Esc | Menu | Options |
 | Mute | M | None | None |
 
@@ -49,6 +51,12 @@ Nothing gets installed. To remove the game, delete the folder.
 - **On** gives the most help and keeps the back of the car in line.
 - **Semi** is the normal setting. The car slides, but helps you catch it.
 - **Off** gives you no help. The wheels can spin, and you can hold a slide with the throttle and steering.
+
+**Night and weather:** the headlights come on by themselves at night, in rain and in fog. Rain makes the road slippery, pavement most of all. Fog only hides it. On Snezhny Pass it snows instead of raining.
+
+**Crash damage** is an experiment, and off until you turn it on in **Settings**, under **Experimental**. A big crash then crumples the front of the car, throws your driver out through the windshield in slow motion, and ends the run.
+
+![The driver flying over a field after a crash, with the words Driver thrown 95 ft](images/crash.jpg)
 
 **Tips**
 
@@ -90,16 +98,23 @@ The game has no voice chat, so talk over Discord or a call. If the co-driver lea
 | Koivula | 5.5 km | Dirt. Flat-out Finnish roads with six big jumps |
 | Dragon Gap | 5.2 km | Pavement. Over 60 bends through a Tennessee forest, like the Tail of the Dragon |
 | Valle Cirio | 7.0 km | Desert, like the Baja 1000. A village, river beds, a big jump and a dry lake taken flat out |
+| Snezhny Pass | 5.5 km | Packed snow. A Russian winter road with log villages, hairpins and a long wooden bridge over a frozen river |
 
-The map menu draws each route from above. There are 26 vehicles:
+The map menu draws each route from above. There are 27 vehicles:
 
 - **All-wheel drive:** Lancia Delta Evo 2, Audi Sport Quattro S1, Audi 200 Quattro, Ford RS200, Subaru Impreza, Mitsubishi Lancer Evo IV, Peugeot 205 T16, Toyota Celica GT-Four, Porsche 959, Škoda Fabia Rally2 and Lamborghini Huracán Sterrato.
 - **Rear-wheel drive:** Fiat 131 Abarth, Lancia Stratos, Lancia 037, BMW M3 E30, BMW 2002, Ford Escort RS1800, Porsche 911 Safari, Porsche 944 Safari and the three-wheel Ape.
 - **Front-wheel drive:** Mini Cooper S.
-- **Desert trucks and buggy:** Ford Raptor R, Ram TRX, Chevrolet C10 and a Volkswagen Baja Bug.
+- **Trucks and buggy:** Ford Raptor R, Ram TRX, Chevrolet C10, Toyota Land Cruiser and a Volkswagen Baja Bug.
 - **Time attack:** Corvette C6 on slick tires. It's the fastest on pavement and very slippery on dirt.
 
-![The ten newest cars, from a red Mini to a green and white Škoda](images/new-cars.jpg)
+![A rally car sliding through a snowy Russian village on Snezhny Pass](images/snezhny-pass.jpg)
+
+![Night on Koivula, with the brights on](images/night.jpg)
+
+![Six of the redone cars: Audi S1, Fiat 131, Peugeot 205, Ford RS200, BMW M3 E30 and Subaru Impreza](images/redone-cars.jpg)
+
+![Ten more cars, from a red Mini to a green and white Škoda](images/new-cars.jpg)
 
 ![Driving the Raptor through the forest on Dragon Gap, with the road behind in its mirrors](images/dragon-gap.jpg)
 

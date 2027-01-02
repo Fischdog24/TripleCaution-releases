@@ -4,7 +4,7 @@ Triple Caution is an arcade rally game for Windows, still in early development. 
 
 **[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.6.0/TripleCaution-Windows.zip)** (zip, for Windows)
 
-**Have a racing wheel?** [Download the wheel and pedals test version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/wheel-test-1/TripleCaution-Windows-wheel-test.zip) instead. It's an early test, with no force feedback yet. The [setup steps](https://github.com/Fischdog24/TripleCaution-releases/releases/tag/wheel-test-1) are in its release notes. A driver and co-driver both need the same version.
+**Have a racing wheel?** Get the [wheel and pedals test version](https://github.com/Fischdog24/TripleCaution-releases/releases/tag/wheel-test-1) instead. The download and the setup steps are on that page. It's an early test, with no force feedback yet. A driver and co-driver both need the same version.
 
 [See what's in each version](https://github.com/Fischdog24/TripleCaution-releases/releases)
 

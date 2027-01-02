@@ -2,7 +2,7 @@
 
 Triple Caution is an arcade rally game for Windows, still in early development. Pick a map and a car, then slide it down the road from the driver's seat, against the clock. Drive alone, or bring a friend online as your co-driver.
 
-**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.6.0/TripleCaution-Windows.zip)** (zip, for Windows)
+**[Download the newest version](https://github.com/Fischdog24/TripleCaution-releases/releases/download/v0.7.0/TripleCaution-Windows.zip)** (zip, for Windows)
 
 **Have a racing wheel?** Get the [wheel and pedals test version](https://github.com/Fischdog24/TripleCaution-releases/releases/tag/wheel-test-1) instead. The download and the setup steps are on that page. It's an early test, with no force feedback yet. A driver and co-driver both need the same version.
 
@@ -37,6 +37,7 @@ Nothing gets installed. To remove the game, delete the folder.
 | Back to the road | R | Y | Triangle |
 | Shift up (manual) | Caps Lock | B | Circle |
 | Shift down (manual) | Left or right Shift | X | Square |
+| Look around | None | Right stick | Right stick |
 | Headlights on or off | L | D-pad up | D-pad up |
 | Flash the brights (hold) | F | LB | L1 |
 | Pause | Esc | Menu | Options |
@@ -73,22 +74,26 @@ Nothing gets installed. To remove the game, delete the folder.
 
 ## Drive with a co-driver
 
-One of you drives. The other sits in the passenger seat with a GPS and calls out the road. You each need a Windows PC and **the same version of the game**, but no account. The game won't let you play together if your versions don't match.
+One of you drives. The other sits in the passenger seat, holds a tablet with a GPS and calls out the road. You each need a Windows PC and **the same version of the game**, but no account. The game won't let you play together if your versions don't match.
 
 1. The driver presses **Drive > Multiplayer > Start a crew** and sends the code on screen to the co-driver.
 2. The co-driver presses **Drive > Multiplayer > Join a crew** and types or pastes the code.
 3. The driver picks the map and the car. The countdown starts when both of you have loaded in.
 
-The game has no voice chat, so talk over Discord or a call. If the co-driver leaves, the driver can finish alone.
+The game has no voice chat, so talk over Discord or a call. To drive another map together, the driver picks **Change map** in the pause menu or after a run. If the co-driver leaves, the driver can finish alone.
 
 | Co-driver | Keyboard and mouse | Controller |
 |---|---|---|
-| Look around | Mouse | Right stick |
-| Lean in to the GPS | Space or right mouse button | Either trigger, or A / Cross |
+| Look around | Mouse or arrow keys | Right stick |
+| Bring the tablet up (tap or hold) | Space or right mouse button | A / Cross, or either trigger |
 | Look straight ahead | C | Press the right stick |
 | Menu | Esc | Menu / Options |
 
-![The co-driver's seat, with a GPS that shows the road ahead and the next calls](images/co-driver.jpg)
+The Ape has only one seat, so its co-driver rides in a plastic lawn chair on the roof.
+
+![The Ape with the co-driver in a lawn chair on its roof](images/lawn-chair.jpg)
+
+![The co-driver holding up the tablet, which shows the road ahead and the next calls](images/co-driver.jpg)
 
 ## Maps and cars
 
@@ -124,7 +129,7 @@ The map menu draws each route from above. There are 27 vehicles:
 
 ![A car flying through the finish banner on Koivula](images/koivula.jpg)
 
-![A narrow village street on Borgo Alto](images/borgo-alto.jpg)
+![Passing a café in a village on Borgo Alto](images/borgo-alto.jpg)
 
 ![Driving along a cliff road on Falcon Ridge](images/falcon-ridge.jpg)
 

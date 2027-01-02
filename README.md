@@ -64,7 +64,7 @@ Nothing gets installed. To remove the game, delete the folder.
 **Tips**
 
 - For a fast start, hold the gas during the countdown. The car takes off when it ends.
-- Slow down before a corner, not in the middle of it. There's no minimap, so watch the road ahead.
+- Slow down before a corner, not in the middle of it. When you drive alone, the GPS on the dash shows the road ahead, but not how tight a bend is.
 - On Valle Cirio, the rows of bumps throw low cars around, so slow down for them. The desert trucks and the Baja Bug can take them flat out.
 - Tap the handbrake to swing the back of the car around a tight bend.
 - Hold the brake and the handbrake together to lock the back wheels while you slow down. You can still steer.

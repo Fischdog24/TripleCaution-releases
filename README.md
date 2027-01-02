@@ -32,7 +32,7 @@ Nothing gets installed. To remove the game, delete the folder.
 |---|---|---|---|
 | Steer | A and D, or left and right arrows | Left stick or D-pad | Left stick or D-pad |
 | Accelerate | W or up arrow | RT | R2 |
-| Brake, and reverse once stopped | S or down arrow | LT | L2 |
+| Brake. Once stopped, let go and press again to reverse | S or down arrow | LT | L2 |
 | Handbrake | Space | A or RB | Cross or R1 |
 | Back to the road | R | Y | Triangle |
 | Shift up (manual) | Caps Lock | B | Circle |
@@ -57,6 +57,8 @@ Nothing gets installed. To remove the game, delete the folder.
 
 **Night and weather:** the headlights come on by themselves at night, in rain and in fog. Rain makes the road slippery, pavement most of all. Fog only hides it. On Snezhny Pass it snows instead of raining.
 
+**Deep snow** lies beside the road on Snezhny Pass. Your car plows a lane through it, and the lane stays until you restart.
+
 **Crash damage** is an experiment, and off until you turn it on in **Settings**, under **Experimental**. A big crash then crumples the front of the car, throws your driver out through the windshield in slow motion, and ends the run.
 
 ![The driver flying over a field after a crash, with the words Driver thrown 95 ft](images/crash.jpg)
@@ -70,6 +72,7 @@ Nothing gets installed. To remove the game, delete the folder.
 - Hold the brake and the handbrake together to lock the back wheels while you slow down. You can still steer.
 - When the back slides out, steer the way it's sliding to catch it.
 - Start with an all-wheel-drive car (AWD in the car menu). The rear-wheel-drive ones (RWD) spin more easily. If you keep spinning, turn traction control on.
+- If the speed effects bother you, switch off **Motion blur** and lower **Camera motion** in **Settings**.
 - If the game runs slowly, turn off **Working mirrors** in **Settings**.
 
 ## Drive with a co-driver
@@ -80,7 +83,7 @@ One of you drives. The other sits in the passenger seat, holds a tablet with a G
 2. The co-driver presses **Drive > Multiplayer > Join a crew** and types or pastes the code.
 3. The driver picks the map and the car. The countdown starts when both of you have loaded in.
 
-The game has no voice chat, so talk over Discord or a call. To drive another map together, the driver picks **Change map** in the pause menu or after a run. If the co-driver leaves, the driver can finish alone.
+The game has no voice chat, so talk over Discord or a call. To drive another map together, the driver picks **Change map** in the pause menu or after a run. If the co-driver leaves, the driver gets a message and the GPS, and can finish alone.
 
 | Co-driver | Keyboard and mouse | Controller |
 |---|---|---|
@@ -94,6 +97,8 @@ The Ape has only one seat, so its co-driver rides in a plastic lawn chair on the
 ![The Ape with the co-driver in a lawn chair on its roof](images/lawn-chair.jpg)
 
 ![The co-driver holding up the tablet, which shows the road ahead and the next calls](images/co-driver.jpg)
+
+![Driving alone, with the GPS on the right of the dash showing the road ahead](images/solo-gps.jpg)
 
 ## Maps and cars
 
@@ -117,6 +122,8 @@ The map menu draws each route from above. There are 27 vehicles:
 
 ![A rally car sliding through a snowy Russian village on Snezhny Pass](images/snezhny-pass.jpg)
 
+![A Raptor plowing a lane through deep snow on Snezhny Pass](images/snow-plow.jpg)
+
 ![Night on Koivula, with the brights on](images/night.jpg)
 
 ![Six of the redone cars: Audi S1, Fiat 131, Peugeot 205, Ford RS200, BMW M3 E30 and Subaru Impreza](images/redone-cars.jpg)
@@ -126,6 +133,8 @@ The map menu draws each route from above. There are 27 vehicles:
 ![Driving the Raptor through the forest on Dragon Gap, with the road behind in its mirrors](images/dragon-gap.jpg)
 
 ![A Raptor in the air over the big jump on Valle Cirio](images/valle-cirio.jpg)
+
+![A Ford Escort trailing dust on Valle Cirio](images/valle-cirio-dust.jpg)
 
 ![A car flying through the finish banner on Koivula](images/koivula.jpg)
 
